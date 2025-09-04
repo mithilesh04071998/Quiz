@@ -1,4 +1,4 @@
-package com.quizosphere
+package com.mithilesh.quizosphere
 
 import android.app.Application
 import android.content.res.Configuration

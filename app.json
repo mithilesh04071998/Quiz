@@ -2,6 +2,22 @@
   "expo": {
     "name": "quizosphere",
     "slug": "quizosphere",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "android": {
+      "package": "com.mithilesh.quizosphere",
+      "googleServicesFile": "./google-services.json"
+    },
+    "ios": {
+      "bundleIdentifier": "com.mithilesh.quizosphere",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "15e7797d-6212-4696-896f-a1824494246e"
+      }
+    }
   }
 }

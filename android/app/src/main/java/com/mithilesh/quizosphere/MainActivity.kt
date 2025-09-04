@@ -1,4 +1,4 @@
-package com.quizosphere
+package com.mithilesh.quizosphere
 
 import android.os.Build
 import android.os.Bundle

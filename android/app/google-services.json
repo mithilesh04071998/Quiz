@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775598802425",
+    "project_id": "quizosphere-f04ad",
+    "storage_bucket": "quizosphere-f04ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775598802425:android:59d426218159ec2e60e928",
+        "android_client_info": {
+          "package_name": "com.mithilesh.quizosphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwnN16cJpR16xsV_nAdvoBJeogtkiO6_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
